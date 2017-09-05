@@ -133,3 +133,23 @@ Example:
 EasyChat.AddCTRLShortcut(KEY_BACKSLASH,function(panel,text,caretpos,pretext,posttext) return "" end)
 
 The example above will remove everything from the textentry if you press CTRL+BLACKSLASH, for a panel to use the registered shortcuts you need to use EasyChat.UseRegisteredShortcuts. This function has 3 parameters, the panel you want to use it on (should be a textentry or a child of such), the last key that was pressed and the current key that is getting pressed ie EasyChat.UseRegisteredShortcuts(panel,lastkey,currentkey) 
+
+### HOOKS
+
+If you need to run some things at specific time relatively to easychat, then this section is for you.
+Here's the list of hooks easychat runs.
+
+Shared:
+```
+ECInitialized - ran when everything has initialized, no argument passed
+ECDestroyed - ran when easychat gets destroyed (when disabled or reloaded), no argument is passed
+ECOpened - ran when a player opens easychat (always return localplayer on client), the player opening the chat is passed
+ECClosed - ran when a player closes easychat (always return localplayer on client), the player closing the chat is passed
+ECPreLoadModules - ran before easychat loads modules 
+ECPostLoadModules - ran after easychat loaded modules
+```
+
+Client:
+```
+ECOpenURL - ran when a player attempts to open an url, the url is passed, return false to prevent opening of the url passed
+```
