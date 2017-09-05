@@ -1,4 +1,3 @@
-## Developers
 When making EasyChat, I didnt forget fellow developers that would mess with it, or even add content to it, that's why I made EasyChat modular and plug & play.
 
 #### Adding a module
