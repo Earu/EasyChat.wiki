@@ -92,4 +92,5 @@ ECPostLoadModules - ran after easychat loaded modules
 Client:
 ```
 ECOpenURL - ran when a player attempts to open an url, the url is passed, return false to prevent opening of the url passed
+ECShouldOpen - ran before the chatbox opens, return false to prevent the chatbox from opening
 ```
