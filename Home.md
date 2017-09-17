@@ -28,7 +28,7 @@ If you know what fonts Garry's Mod posseses you can change the font of your chat
 You can also change the size of the font in the chatbox and chatHUD by changing the numbers relative to them, those should be placed under the font name text entry.
 
 #### Various other settings
-- "ChatHUD follows chatbox", this makes the chat HUD follows the chatbox position on your screen.
+- "ChatHUD follows chatbox", this makes the chat HUD follow the chatbox position on your screen.
 - "Display timestamps", if you enable it you will see the time at which a message was sent.
 - "Display team tags",enabled it will show the rank of a player on the server.
 - "Color team tags",enabled it will give the rank tag(team tag if enabled) its respectful color.
