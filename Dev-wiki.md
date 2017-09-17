@@ -74,6 +74,16 @@ EasyChat.AddCTRLShortcut(KEY_BACKSLASH,function(panel,text,caretpos,pretext,post
 ```
 The example above will remove everything from the textentry if you press CTRL+BLACKSLASH, for a panel to use the registered shortcuts you need to use EasyChat.UseRegisteredShortcuts. This function has 3 parameters, the panel you want to use it on (should be a textentry or a child of such), the last key that was pressed and the current key that is getting pressed ie EasyChat.UseRegisteredShortcuts(panel,lastkey,currentkey) 
 
+### Settings
+
+You can register convars of your modules via EasyChat.RegisterConvar, it will create a specific tickbox in the settings tab for the passed convar, you must also provide a description to go along the tickbox. This will work only in a module context, which means you can't add settings after easychat has initialized.
+
+Example:
+```
+local cvar = CreateConVar("hello_world","1",FCVAR_ARCHIVE,"Hello world!")
+EasyChat.RegisterConvar(cvar,"Say hello world!")
+```
+
 ### HOOKS
 
 If you need to run some things at specific time relatively to easychat, then this section is for you.
