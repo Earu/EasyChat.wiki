@@ -83,6 +83,61 @@ local cvar = CreateConVar("hello_world","1",FCVAR_ARCHIVE,"Hello world!")
 EasyChat.RegisterConvar(cvar,"Say hello world!")
 ```
 
+### ChatHUD Tags
+
+With the latest version of EasyChat you have been granted the ability to create fun and useful things with the chathud. Easychat's chathud has "tags" those tags can be created very easily like so:
+
+```lua
+local chathud = EasyChat.ChatHUD
+
+local my_part = {
+    Usable = true, -- Defines if players can use your part in the chat.
+    OkInNicks = true, -- Defines if its okay to display this part when used in player nicknames.
+}
+
+-- str: The parameters passed by the player using the tag as a single string.
+function my_part:Ctor(str)
+    -- Initialise your part properties in there
+
+    return self -- Never forget to return self in your constructor!
+end
+
+function my_part:ComputeSize()
+    -- This is where you set the Size property.
+    -- If you're not rendering anything with this part 
+    -- you should probably not override this function.
+    self.Size = { W = 0, H = 0 }
+end
+
+-- ctx: Drawing context, can be used to pass variables around, push matrices etc...
+function my_part:Draw(ctx)
+    -- This is where you should draw cool things, text, rectangles and whatnot.
+    -- This is run within a HUDPaint hook (2d context).
+end
+
+function my_part:LineBreak()
+    -- This is a very important function if you're rendering anything that has a size.
+    -- It defines what behaviour the chathud should follow when your part is too big for 
+    -- the current line.
+end
+
+-- line: The line at which your part is about to get pushed to.
+-- last_index: The position of the last part of the line where your part is about to get pushed.
+function my_part:PreLinePush(line, last_index)
+    -- Anything you want to do before your part is pushed onto a line of the chathud.
+end
+
+function my_part:PostLinePush()
+    -- Anything you want to do after your part is pushed onto a line of the chathud.
+end
+
+-- Let's register our part, so players can use it.
+-- It would be as following: <coolpart=param1,param2>text
+chathud:RegisterPart("coolpart", my_part)
+```
+
+More examples on how to create new tags (parts) can be found [here](https://github.com/Earu/EasyChat/blob/master/lua/easychat/client/default_tags.lua).
+
 ### HOOKS
 
 If you need to run some things at specific time relatively to easychat, then this section is for you.
