@@ -1,5 +1,5 @@
 # An open-source advanced chat addon for users and developers.
-Modular,Fully customizable and developer friendly EasyChat provides a good amount of features for both users and developers.
+Modular, Fully customizable and developer friendly EasyChat provides a good amount of features for both users and developers.
 
 EasyChat aims to be easy but also to provide a good amount of features at the same time, for that a lot of settings for customization have been added through the development.
 
