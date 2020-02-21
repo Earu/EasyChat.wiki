@@ -16,7 +16,9 @@ The first one is a string that will be the name of the mode, and the second one 
 
 Example:
 ```lua
-EasyChat.AddMode("Console",function(text) LocalPlayer():ConCommand(text) end)
+EasyChat.AddMode("Console", function(text) 
+    LocalPlayer():ConCommand(text) 
+end)
 ```
 
 #### Adding a tab
@@ -69,7 +71,9 @@ EasyChat provides a way to "emulate" keyboard shortcut, there are two functions 
 
 Example:
 ```lua
-EasyChat.AddCTRLShortcut(KEY_BACKSLASH, function(panel, text, caret_pos, text_before, text_after) return "" end)
+EasyChat.AddCTRLShortcut(KEY_BACKSLASH, function(panel, text, caret_pos, text_before, text_after) 
+    return "" 
+end)
 ```
 The example above will remove everything from the DTextEntry if you press CTRL + BACKSLASH, for a panel to use the registered shortcuts you need to use ``EasyChat.UseRegisteredShortcuts``. This function has 3 parameters, the panel you want to use it on (should be a DTextEntry or a child inheriting its properties), the last key that was pressed and the current key that is getting pressed e.g ``EasyChat.UseRegisteredShortcuts(panel,lastkey,currentkey)`` 
 
