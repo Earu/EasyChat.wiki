@@ -178,6 +178,30 @@ chathud:RegisterPart("coolpart", my_part)
 
 More examples on how to create new tags (parts) can be found [here](https://github.com/Earu/EasyChat/blob/master/lua/easychat/modules/client/extra_tags.lua).
 
+### Drawing using EasyChat markup
+
+Cool, you can add tags to the chat hud but what if you want to draw that text like EasyChat does? Well its fairly easy you can use EasyChat markup exactly like gmod markup.
+
+```lua
+local markup = ec_markup.Parse("<hsv=t()*300>rainbow text")
+hook.Add("HUDPaint", "rainbow_text", function()
+    markup:Draw(500, 500)
+end)
+```
+
+For example of advanced uses of the markup there are a few examples available:
+- https://gist.github.com/Earu/4bbc00deb37271b79d4bc3cbf5dfc29f#file-easychat_targetid-lua-L61
+- https://gist.github.com/Earu/b437be27eb75780f108ac6cad58eecde#file-easychat_nametags-lua-L26
+
+**Recurrent questions:**
+
+Q: I want to strip out all tags from a string, how can I do that?
+
+A: You can use the markup to parse the string and then use `:GetText()` on the markup object.
+```lua
+local stripped_text = ec_markup.Parse("<hsv=t()*300> woah rainbow text"):GetText()
+```
+
 ### Hooks
 Here's the list of hooks EasyChat runs.
 
