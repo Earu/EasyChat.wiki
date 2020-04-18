@@ -188,7 +188,18 @@ Shared:
 - `ECClosed`: Ran when a player (always LocalPlayer() on client) closes the chatbox. `(Player ply) -> void`
 - `ECPreLoadModules`: Ran before EasyChat modules.`() -> void`
 - `ECPostLoadModules`: Ran after EasyChat modules. `() -> void`
+- `ECPreDestroy`: Ran before EasyChat gets cleared for reload or other reasons. `() -> void`
+- `ECPostDestroy`: Ran after EasyChat has been cleared for reload or other reasons. `() -> void`
+- `ECPostInitialized`: Ran after EasyChat is done initializing for the first time (NOT A RELOAD). `() -> void`
 
 Client:
 - `ECOpenURL`: Ran when the local player opens an URL via the chatbox. Returning false will prevent the player from opening the URL. (Player ply) -> boolean
-- `ECShouldOpen`: Ran before the chatbox opens, return false to prevent the chatbox from opening. `() -> boolean`
+- `ECShouldOpen`: Ran before the chatbox opens it passes the mode in which it was opened (secondary or normal) and the requested EasyChat mode if its opened in secondary mode. Return false to prevent the chatbox from opening. `(boolean, number?) -> boolean`
+- `ECSecondaryOpen`: Ran when the chat is opened in secondary mode, passes the name of which EasyChat mode will be used. Return true to notify EasyChat that you have handled this hook. `(string) -> boolean`
+- `ECTabChanged`: Ran when the active tab changes in the chat, passes the previous active tab name and the current active tab name. `(string, string) -> void`
+- `ECShouldSendMessage`: Ran when the local player wants to send a message from the chat. Return false to block the message from being sent. `(string) -> boolean`
+- `ECSettingsOpened`: Ran when the chat settings are opened. `() -> void`
+- `ECHUDBoundsUpdate`: Ran every time the chat hud bounds update, passes x, y, width, height of the hud. Return new bounds to change the position of the chat hud. `(number, number, number, number) -> number, number, number, number`
+- `ECHUDFontChanged`: Ran when the local player changes the chat hud font, passes the font data. `(table) -> void`
+- `ECMacroRegistered`: Ran when a macro is registered, passes the macro name and its data. `(string, table) -> void`
+- `ECMacroDeleted`: Ran when a macro is deleted, passes the macro name. `(string) -> void`
