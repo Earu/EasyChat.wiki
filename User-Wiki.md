@@ -15,6 +15,7 @@ As you probably noticed when you're typing in the main tab("Global") you have a 
 
 There are 3 default modes for EasyChat by default:
 - "Say" mode, is the basic mode it allows you to talk with other players like with the default chat.
+- "Team" mode, the basic team chat mode, functionality will differ depending on what the gamemode you're playing is.
 - "Local" mode, allows you to talk to nearby players, you can change the distance at which player will be albe to see what you typed with easychat_local_msg_distance console command.
 - "Console" mode, allows you type in your console from the chat.
 
