@@ -11,12 +11,13 @@ EasyChat aims to be easy but also to provide a good amount of features at the sa
 - The "Lua" tab is for developers, you can run lua code from there.
 
 #### Typing Modes
-As you probably noticed when you're typing in the main tab("Global") you have a small button next to the area of where you are typing to text other players. This button shows you current mode of typing and allows you to change it (you can also use tab with chat empty).
+As you probably noticed when you're typing in the main tab ("Global") there is a few buttons next to the text input. 
+The left button displays and allows you to choose what chat mode you are going to be using.
 
 There are 4 default modes for EasyChat by default:
 - "Say" mode, is the basic mode it allows you to talk with other players like with the default chat.
 - "Team" mode, the basic team chat mode, functionality will differ depending on what the gamemode you're playing is.
-- "Local" mode, allows you to talk to nearby players, you can change the distance at which player will be albe to see what you typed with easychat_local_msg_distance console command.
+- "Local" mode, allows you to talk to nearby players, you can change the distance at which players will be able to see your messages with easychat_local_msg_distance console command.
 - "Console" mode, allows you type in your console from the chat.
 
 #### Chat Tags
