@@ -1,7 +1,28 @@
-### Hooks
+## Introduction
+Most of the EasyChat API can be found within the `EasyChat` global table that is available on both client and server realms. EasyChat also provides an API for its own markup parsing and drawing thats available from the `ec_markup` global table available on the client realm.
+
+## Functions
+- ```EasyChat.AddDeadTag(table msg_components) -> table``` [CL]
+    - Adds a `(DEAD)` string to the table passed and returns said table. If no table is passed a new one is created.
+- ```EasyChat.AddTeamTag(table msg_components) -> table``` [CL]
+    - Adds a `(TEAM)` string to the table passed and returns said table. If no table is passed a new one is created.
+- ```EasyChat.AddLocalTag(table msg_components) -> table``` [CL]
+    - Adds a `(LOCAL)` string to the table passed and returns said table. If no table is passed a new one is created.
+- ```EasyChat.AddNameTags(Player ply, table msg_components) -> table``` [CL]
+    - Adds team name and team color to the table passed depending on the local user settings and return said table. If no table is passed a new one is created.
+- ```EasyChat.AddText(Panel richtext, varargs ...) -> void``` [CL]
+    - Similar to chat.AddText but for richtext panels, it uses the local user settings and EasyChat features.
+- ```EasyChat.AddMode(String mode_name, function(String text) callback) -> void``` [CL]
+    - Adds a new typing mode that will use the callback passed when used.
+- ```EasyChat.AddTab(String tab_name, Panel tab_panel, String? icon_path) -> void``` [CL]
+    - Adds a new tab to the chatbox using the name and panel passed.
+
+WIP
+
+## Hooks
 Here's the list of hooks EasyChat runs.
 
-Shared:
+### Shared
 - `ECInitialized`: Ran when everything has initialized. 
    - ```() -> void```
 
@@ -29,7 +50,7 @@ Shared:
 - `ECPostInitialized`: Ran after EasyChat is done initializing for the first time (NOT A RELOAD). 
    - ```() -> void```
 
-Client:
+### Client
 - `ECOpenURL`: Ran when the local player opens an URL via the chatbox. Returning false will prevent the player from opening the URL. 
    - ```(Player ply) -> boolean```
 
