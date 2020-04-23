@@ -13,7 +13,7 @@ EasyChat aims to be easy but also to provide a good amount of features at the sa
 #### Typing Modes
 As you probably noticed when you're typing in the main tab("Global") you have a small button next to the area of where you are typing to text other players. This button shows you current mode of typing and allows you to change it (you can also use tab with chat empty).
 
-There are 3 default modes for EasyChat by default:
+There are 4 default modes for EasyChat by default:
 - "Say" mode, is the basic mode it allows you to talk with other players like with the default chat.
 - "Team" mode, the basic team chat mode, functionality will differ depending on what the gamemode you're playing is.
 - "Local" mode, allows you to talk to nearby players, you can change the distance at which player will be albe to see what you typed with easychat_local_msg_distance console command.
