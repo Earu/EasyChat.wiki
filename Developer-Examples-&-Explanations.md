@@ -1,5 +1,3 @@
-EasyChat provides a plug and play module system, which makes it very easy to develop with.
-
 #### Adding a module
 As glua developer you probably already have made those silly little scripts using `PlayerSay` or `OnPlayerChat` hooks, well if you were looking for a place to put those little scripts, you can just put them in `easychat/modules/` directory, its as simple as that.
 In theory EasyChat can run everything as a module, if it placed correctly within its module directory.
