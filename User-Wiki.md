@@ -24,7 +24,3 @@ The list of all chat tags available in EasyChat can be found in settings -> chat
 
 #### Console Commands
 You can find out about all EasyChat console commands by typing `find easychat` in your console.
-
-
-#### WARNING
-This wiki is non-exhaustive, due to how developers can expand EasyChat not all features are going to be documented here
