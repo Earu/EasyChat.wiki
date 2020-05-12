@@ -20,7 +20,8 @@ EasyChat comes in with "chat tags" these allow you to modify how your text looks
 
 For example if you wanted rainbow text you could use the following text: `<hsv=t()*300>Rainbow Text!`. Typically chat tags are formatted like this: `<tag_name=value1, value2, ...>`. Some tags like the `hsv` tag can take "math expressions" as input, for a full list of the mathematical functions that can be used you can check [this](https://github.com/Earu/EasyChat/blob/master/lua/easychat/client/expressions.lua#L1).
 
-The list of all chat tags available in EasyChat can be found in settings -> chathud.
+The list of all chat tags available in EasyChat can be found in settings -> chathud -> show help & examples.
+Alternatively you can also type `easychat_hud_examples` in your console.
 
 #### Console Commands
 You can find out about all EasyChat console commands by typing `find easychat` in your console.
