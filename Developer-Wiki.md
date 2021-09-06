@@ -52,7 +52,7 @@ Here's the list of hooks EasyChat runs.
 
 ### Client
 - `ECOpenURL`: Ran when the local player opens an URL via the chatbox. Returning false will prevent the player from opening the URL. 
-   - ```(Player ply) -> boolean```
+   - ```(string URL) -> boolean```
 
 - `ECShouldOpen`: Ran before the chatbox opens it passes the mode in which it was opened (secondary or normal) and the requested EasyChat mode if its opened in secondary mode. Return false to prevent the chatbox from opening. 
    - ```(boolean is_secondary, number? requested_mode) -> boolean```
